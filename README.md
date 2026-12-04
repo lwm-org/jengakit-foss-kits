@@ -1,7 +1,6 @@
 # jengakit-foss-kits
 
-The kits for the jengaKIT engine ([lwm-org/jengakit](https://github.com/lwm-org/jengakit)),
-released on their own cadence. Each kit is published as a GitHub release
+The kits for the jengaKIT engine. Each kit is published as a GitHub release
 `<kit>-v<version>` with one asset, `<kit>.tar.gz`, and listed in `index.json` on
 the rolling `registry-latest` release. The engine's marketplace reads that index.
 
@@ -15,8 +14,7 @@ license is to be announced.
 
 Fork the repo, branch, change a kit (bump its `version`), and open a pull
 request to `dev`. `validate.yml` runs on the pull request and needs no secrets.
-Releases happen on `main` through a `dev` to `main` pull request. The engine
-lives in [lwm-org/jengakit](https://github.com/lwm-org/jengakit).
+Releases happen on `main` through a `dev` to `main` pull request.
 
 ## Layout
 
